@@ -58,11 +58,18 @@ Run `cd server && npm test` with MongoDB running locally (or set `TEST_MONGO_URI
 - Two people advancing the same incident at once are not handled
 - No automated frontend tests
 
-## AI development experience
-The first version of this project was generated with Claude.
+## AI Development Experience
 
-Code0 tasks (fill in only what you actually did):
+The initial version of this project was scaffolded with Claude. Subsequent exploration, testing, and feature work were performed using **Code0** in VS Code, with all changes manually reviewed and verified.
 
-| Task | How Code0 helped | What I verified | Outcome |
+### Code0 Task Log
+
+| Task | How Code0 Helped | Verification | Outcome |
 |---|---|---|---|
-| | | | |
+| **Codebase walkthrough:** Trace how clicking **Report incident** persists to MongoDB | _[e.g., Summarized request flow from React form submit to Mongoose `create()`]_ | _[e.g., Cross-checked against `client/src/App.jsx`, `client/src/api.js`, `server/src/app.js`, and `server/src/Incident.js`]_ | _[e.g., Accurate / Minor correction noted]_ |
+| **API testing:** Add a test for posting a note to a non-existent incident | _[e.g., Added a 404 test case to `server/test/api.test.js`]_ | _[e.g., Ran `cd server && npm test` with local MongoDB / `TEST_MONGO_URI`]_ | _[e.g., Passed (X/X tests) / Fixed assertion]_ |
+| **Enhancement / Refactor:** _[Edit incident title OR split `App.jsx` into components]_ | _[e.g., Implemented backend route + UI / Extracted child components]_ | _[e.g., Verified UI flow, edge cases, `npm run build`, and `npm test`]_ | _[e.g., Merged as-is / Revised before keeping]_ |
+
+### Notes on Review & Debugging
+- _[Document any prompt refinements, manual fixes, or inaccuracies caught during verification.]_
+- _[Document any environment issues encountered, e.g., MongoDB setup or dependency warnings.]_
